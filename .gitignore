@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Article content — excluded from GitHub
+articles/
+
+# Sensitive credentials and environments
+langgraph-content/
+**/.env
+.env
+
+# Shell scripts with hardcoded credentials
+*.sh
+
+# Output
+output/

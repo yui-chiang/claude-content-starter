@@ -1,0 +1,43 @@
+# Claude Content Starter — 模組設定
+# ✏️  你只需要改這個檔案，不需要碰任何 agent 設定
+
+# ── 基本設定 ──────────────────────────────────────────────────────────
+article:
+  language: "zh-TW"        # 文章語言：zh-TW / en / ja
+  output_folder: "output"  # 產出位置（自動建立，不用手動建）
+
+# ── 模組開關 ──────────────────────────────────────────────────────────
+#
+#  建議的上手順序：
+#
+#  🟢 第一次跑（5 分鐘）
+#     全部 false → 先在本機看到文章輸出
+#
+#  🟡 第二次跑（+15 分鐘）
+#     quality_layer: true → 開啟品質把關，文章更穩定
+#
+#  🔵 第三次跑（+20 分鐘）
+#     publish_to_wordpress: true → 自動發布到 WordPress 草稿
+#     （需先完成 SETUP_CHECKLIST.md 的 Phase 2）
+#
+#  🟣 第四次跑（+30 分鐘）
+#     image_gen: true → 自動生成封面圖
+#     （需先完成 SETUP_CHECKLIST.md 的 Phase 3）
+
+modules:
+  quality_layer: false          # EQ + PP 品質把關 agent
+  publish_to_wordpress: false   # 自動推送到 WordPress（draft）
+  image_gen: false              # 自動生成封面圖（Open Design）
+
+# ── WordPress 設定 ────────────────────────────────────────────────────
+# publish_to_wordpress: true 之後才需要填寫
+wordpress:
+  site_url: ""       # 你的 WordPress 網址，例：https://yoursite.com
+  post_status: "draft"  # 固定 draft，系統不會直接發布
+
+# ── 圖片設定 ──────────────────────────────────────────────────────────
+# image_gen: true 之後才需要填寫
+image:
+  width: 800
+  height: 600
+  design_config: "templates/DESIGN_SYSTEM_TEMPLATE.md"
