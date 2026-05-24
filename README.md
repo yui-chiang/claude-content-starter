@@ -4,6 +4,21 @@
 
 ---
 
+## 目錄
+
+- [30 秒快速開始](#30-秒快速開始)
+- [你會得到什麼](#你會得到什麼)
+- [三個上手階段](#三個上手階段)
+  - [Phase 1 — 本機輸出](#phase-1--本機輸出現在就跑)
+  - [Phase 2 — 發布到 WordPress](#phase-2--發布到-wordpress20-分鐘)
+  - [Phase 3 — 自動生成封面圖](#phase-3--自動生成封面圖30-分鐘)
+- [系統架構](#系統架構)
+- [檔案說明](#檔案說明)
+- [常見問題](#常見問題)
+- [下一步](#下一步)
+
+---
+
 ## 30 秒快速開始
 
 **前提：已安裝 Claude Code**
@@ -49,6 +64,14 @@
 ---
 
 ### Phase 2 — 發布到 WordPress（+20 分鐘）
+
+> **⚠️ 前置條件：必須先完成 WordPress MCP 設定**
+>
+> 發布功能需要透過 WordPress MCP 與你的網站溝通。在開始以下步驟前，請先按照教學完成安裝與授權：
+>
+> **教學：[WordPress MCP 設定指南](https://yujustcoding.com/step-by-step/wordpress-mcp-setup.html)**
+>
+> 完成 MCP 設定後，再繼續以下步驟。
 
 1. 完成 `SETUP_CHECKLIST.md` 的 Phase 2（設定 WordPress MCP）
 2. 填寫 `config.yaml` 的 WordPress 設定：
@@ -144,6 +167,9 @@ claude-content-starter/
 
 **Q：我可以自訂 AI 的寫作風格嗎？**
 可以，填寫 `templates/ARTICLE_STYLE_TEMPLATE.md` 即可。
+
+**Q：WordPress 發布功能無法使用？**
+請確認已完成 WordPress MCP 設定。教學請見：[https://yujustcoding.com/step-by-step/wordpress-mcp-setup.html](https://yujustcoding.com/step-by-step/wordpress-mcp-setup.html)
 
 **Q：想了解系統怎麼設計的？**
 這套系統的完整設計邏輯、每個 agent 的分工原因、以及如何打造屬於你自己的版本，在課程中完整說明。
